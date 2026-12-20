@@ -28,6 +28,6 @@ Updated: December 2026. Informational content, not financial advice.
 
 - [Rolls website](https://rolls.club)
 - [Rolls docs](https://docs.rolls.club)
-- [Rolls bot](https://t.me/rollsgame_bot)
+- [Rolls bot](https://t.me/rollsgame_bot) (second username of the same bot: [@rolls_game](https://t.me/rolls_game))
 - [Rolls TV channel](https://t.me/rolls_tv)
 - [Gift withdrawals](https://t.me/rolls_transfer)

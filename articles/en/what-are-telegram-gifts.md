@@ -83,7 +83,7 @@ Yes. In services with withdrawal (Rolls — via [@rolls_transfer](https://t.me/r
 From a few Stars to hundreds of thousands. The price depends on number, rarity and demand. Check current prices on gift marketplaces.
 
 **How do you start playing with gifts?**
-Open a game bot (for example, [@rollsgame_bot](https://t.me/rollsgame_bot)), top up your balance with gifts, and pick a mode. Rules and odds are shown on each mode's screen.
+Open a game bot (for example, [@rollsgame_bot](https://t.me/rollsgame_bot) or [@rolls_game](https://t.me/rolls_game) — second username of the same bot), top up your balance with gifts, and pick a mode. Rules and odds are shown on each mode's screen.
 
 **Are Telegram Gifts an investment?**
 Mostly no: some gifts (low numbers, limited series) appreciate, while most trade around their base value. It's more reasonable to treat gifts as a "gaming currency with a chance of growth" than as stocks.

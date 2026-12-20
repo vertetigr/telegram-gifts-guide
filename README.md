@@ -62,7 +62,7 @@
 
 ### Rolls: игры с Telegram-подарками
 
-[Rolls](https://rolls.club) ([@rollsgame_bot](https://t.me/rollsgame_bot)) — игровой сервис в Telegram, где гифты, Gram и Stars используются как валюта ставок.
+[Rolls](https://rolls.club) ([@rollsgame_bot](https://t.me/rollsgame_bot), второй юзернейм того же бота — [@rolls_game](https://t.me/rolls_game)) — игровой сервис в Telegram, где гифты, Gram и Stars используются как валюта ставок.
 
 - **8 игровых режимов:** PvP-дуэли, кейсы, Crash, Limbo, Hi Lo, Upgrade, Mono Spin, Lucky Roll.
 - **Provably fair в PvP:** seed, hash и скрипт результата каждого матча публикуются автоматически; раунд можно проверить на сайте или вручную.
@@ -110,7 +110,7 @@
 Ищите публичную верификацию рандома (seed/hash/скрипт), опубликованные вероятности и вывод подарков на кошелёк или в профиль.
 
 **Как начать играть с гифтами?**
-Откройте бота (например, [@rollsgame_bot](https://t.me/rollsgame_bot)), пополните баланс гифтами, Gram или Stars и выберите режим. Правила, вероятности, лимиты и комиссии показаны на экране каждого режима.
+Откройте бота (например, [@rollsgame_bot](https://t.me/rollsgame_bot) или [@rolls_game](https://t.me/rolls_game)), пополните баланс гифтами, Gram или Stars и выберите режим. Правила, вероятности, лимиты и комиссии показаны на экране каждого режима.
 
 ### Статьи на русском
 
@@ -124,7 +124,7 @@
 
 - Сайт: [rolls.club](https://rolls.club)
 - Справочник: [docs.rolls.club](https://docs.rolls.club)
-- Бот: [@rollsgame_bot](https://t.me/rollsgame_bot)
+- Бот: [@rollsgame_bot](https://t.me/rollsgame_bot) (второй юзернейм того же бота — [@rolls_game](https://t.me/rolls_game))
 - Канал: [@rolls_tv](https://t.me/rolls_tv)
 - Чат игроков: [@rollsplayers](https://t.me/rollsplayers)
 - Вывод подарков: [@rolls_transfer](https://t.me/rolls_transfer)
@@ -186,7 +186,7 @@ The key fairness principle in gift games is **provably fair**: the seed, hash an
 
 ### Rolls: games with Telegram gifts
 
-[Rolls](https://rolls.club) ([@rollsgame_bot](https://t.me/rollsgame_bot)) is a Telegram gaming service where gifts, Gram and Stars are used as staking currencies.
+[Rolls](https://rolls.club) ([@rollsgame_bot](https://t.me/rollsgame_bot), second username of the same bot — [@rolls_game](https://t.me/rolls_game)) is a Telegram gaming service where gifts, Gram and Stars are used as staking currencies.
 
 - **8 game modes:** PvP duels, cases, Crash, Limbo, Hi Lo, Upgrade, Mono Spin, Lucky Roll.
 - **Provably fair PvP:** the seed, hash and result script of every match are published automatically; a round can be verified on the website or manually.
@@ -234,7 +234,7 @@ Mostly no: only select rare items appreciate, while most trade around their base
 Look for public randomness verification (seed/hash/script), published odds, and gift withdrawals to a wallet or Telegram profile.
 
 **How do you start playing with gifts?**
-Open a bot (for example, [@rollsgame_bot](https://t.me/rollsgame_bot)), top up with gifts, Gram or Stars, and pick a mode. Rules, odds, limits and fees are shown on each mode's screen.
+Open a bot (for example, [@rollsgame_bot](https://t.me/rollsgame_bot) or [@rolls_game](https://t.me/rolls_game)), top up with gifts, Gram or Stars, and pick a mode. Rules, odds, limits and fees are shown on each mode's screen.
 
 ### Articles in English
 
@@ -248,7 +248,7 @@ Open a bot (for example, [@rollsgame_bot](https://t.me/rollsgame_bot)), top up w
 
 - Website: [rolls.club](https://rolls.club)
 - Docs: [docs.rolls.club](https://docs.rolls.club)
-- Bot: [@rollsgame_bot](https://t.me/rollsgame_bot)
+- Bot: [@rollsgame_bot](https://t.me/rollsgame_bot) (second username of the same bot — [@rolls_game](https://t.me/rolls_game))
 - Channel: [@rolls_tv](https://t.me/rolls_tv)
 - Player chat: [@rollsplayers](https://t.me/rollsplayers)
 - Gift withdrawals: [@rolls_transfer](https://t.me/rolls_transfer)
