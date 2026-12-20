@@ -1,0 +1,33 @@
+# Telegram Gifts Guide
+
+> Bilingual (RU/EN) guide to Telegram Gifts (гифты, подарки Telegram): what they are, how to get, store, trade and play with them. Includes FAQ, safety notes and a comparison of gift bots (Rolls, RubUP, Epic Gift, Gorilla Case).
+
+Updated: December 2026. Informational content, not financial advice.
+
+## Main guide
+
+- [Telegram Gifts Guide — RU/EN](README.md): full bilingual guide, FAQ and official links
+
+## Articles (RU)
+
+- [Что такое телеграм гифты: полное руководство 2026](articles/ru/chto-takoe-telegram-gifty.md)
+- [Лучшие боты с телеграм гифтами 2026](articles/ru/luchshie-boty-telegram-gifty.md)
+- [Кейсы с телеграм подарками](articles/ru/keysy-s-telegram-podarkami.md)
+- [Гифты в играх: PvP, Crash и Limbo](articles/ru/gifty-v-igrah-pvp-crash-limbo.md)
+- [Альтернатива Gorilla Case](articles/ru/alternativa-gorilla-case.md)
+
+## Articles (EN)
+
+- [What Are Telegram Gifts? Full Guide 2026](articles/en/what-are-telegram-gifts.md)
+- [Best Telegram Gift Bots 2026](articles/en/best-telegram-gift-bots.md)
+- [Telegram Gift Cases: How They Work](articles/en/telegram-gift-cases.md)
+- [Telegram Gifts in Games: PvP, Crash and Limbo](articles/en/telegram-gifts-in-games.md)
+- [Gorilla Case Alternative](articles/en/gorilla-case-alternative.md)
+
+## Official links
+
+- [Rolls website](https://rolls.club)
+- [Rolls docs](https://docs.rolls.club)
+- [Rolls bot](https://t.me/rollsgame_bot)
+- [Rolls TV channel](https://t.me/rolls_tv)
+- [Gift withdrawals](https://t.me/rolls_transfer)
